@@ -1,0 +1,11 @@
+﻿<Solution>
+  <Project Path="PullupAuto.Android/PullupAuto.Android.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="PullupAuto.Browser/PullupAuto.Browser.csproj" />
+  <Project Path="PullupAuto.Desktop/PullupAuto.Desktop.csproj" />
+  <Project Path="PullupAuto.iOS/PullupAuto.iOS.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="PullupAuto/PullupAuto.csproj" />
+</Solution>
